@@ -3,5 +3,3 @@ openpyxl
 SQLAlchemy
 PyMySQL
 python-dotenv
-pathlib
-urllib.parse

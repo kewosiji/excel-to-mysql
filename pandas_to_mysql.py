@@ -27,7 +27,7 @@ def load_config():
             "db_table":os.getenv("DB_TABLE"),
             }
     return config,base_dir
-#==============检查文件是否存在===============
+#==============检查配置文件是否存在===============
 def validate_config(config):
     """
     检查必要配置是否存在
